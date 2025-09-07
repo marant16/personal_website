@@ -1,4 +1,43 @@
 baseURL = 'https://example.org/'
 languageCode = 'en-us'
-title = 'My New Hugo Site'
+title = 'Marcelo Antezana'
 theme = 'typo'
+
+
+[params]
+# Meta description
+description = ""
+
+# Appearance settings
+theme = 'auto'
+colorPalette = 'default'
+hideHeader = false
+
+
+# Intro on main page, content is markdown
+homeIntroTitle = ''
+homeIntroContent = """
+Hi!, I am a self-taught engineer who likes solving intricate problems, building tools that benefit people, and understanding complex systems and dynamics. 
+
+In my [experience](/experience) I gained many [technical skills](/skills) but I am currently focused on software engineering and data solutions. 
+
+Feel free to look at [my posts](/posts) or read more about [this website and myself](/about)
+""" 
+
+# Social icons
+[[params.social]]
+name = "github"
+url = "https://github.com/marant16"
+
+# Main menu pages
+[[params.menu]]
+name = "home"
+url = "/"
+
+[[params.menu]]
+name = "posts"
+url = "/posts"
+
+[[params.menu]]
+name = "about"
+url = "/about"
